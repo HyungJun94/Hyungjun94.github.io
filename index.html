@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hyungjun Lim · Statistics at Korea University</title>
+<meta name="description" content="Hyungjun Lim studies multivariate extremes, functional outliers and unpaired regression at Korea University.">
+<style>
+*{box-sizing:border-box}html{color:#182c42;background:#fff;scroll-padding-top:2rem}body{margin:auto;width:min(1080px,88%);font:17px/1.65 Arial,sans-serif}header,nav,footer,.links{display:flex;align-items:center;gap:26px;flex-wrap:wrap}header,footer{justify-content:space-between;padding:24px 0;font-size:15px}header{border-bottom:1px solid #d7dfe5}a{color:#942342;text-decoration:none}a:hover,a:focus-visible{text-decoration:underline;text-underline-offset:5px}nav a{color:inherit}.brand{font:bold 23px Georgia;letter-spacing:-1px}article,section{display:grid;border-bottom:1px solid #d7dfe5;gap:5%}article{grid-template-columns:54% 41%;align-items:center;padding:76px 0}section{grid-template-columns:23% 72%;padding:42px 0}h1,h2,h3{font:normal 32px/1.22 Georgia,serif;margin:0}h1{font-size:clamp(50px,6vw,80px);letter-spacing:-.045em;margin:8px 0 16px}h3{font-size:25px}small{font:bold 12px/1.6 Arial;letter-spacing:1.6px;text-transform:uppercase;color:#942342}p{color:#41536a;margin:10px 0 16px}.links{font-size:15px;font-weight:bold;gap:18px}figure{margin:0}svg{width:100%}details figure{max-width:440px;margin:16px auto}figcaption{font:italic 15px Georgia;color:#52647b;text-align:center}details{margin-top:14px}summary{cursor:pointer;color:#942342;font-size:15px}section div+div{border-top:1px solid #e3e8ec;margin-top:26px;padding-top:26px}footer{color:#52647b}
+@media(max-width:800px){article,section{grid-template-columns:1fr;gap:24px;padding:34px 0}figure{width:min(100%,400px);margin:auto}header,nav{gap:14px}nav{font-size:14px}h2{font-size:28px}body{font-size:16px}h3{font-size:23px}}
+</style>
+</head>
+<body id="top">
+<header><a href="#top" class="brand" aria-label="Hyungjun Lim home">HL.</a><nav><a href="#research">Research</a><a href="#papers">Publications</a><a href="#software">Software</a><a href="#teaching">Teaching</a><a href="#cv">CV</a></nav></header>
+<main>
+<article>
+<div><small>Statistics · Korea University</small>
+<h1>Hyungjun Lim</h1>
+<p>I am a Ph.D. candidate in the Department of Statistics at Korea University, advised by Prof. Arlene K. H. Kim. I defended my doctoral dissertation in December 2026 and expect to receive my degree in February 2027.</p>
+<p>My research focuses on statistical theory and methodology. In particular, I am interested in how the ordering of observations can be exploited to address challenging statistical problems. During my Ph.D., I explored this theme across unpaired regression, shape outlier detection in functional data, and multivariate extremal dependence estimation. My current work encompasses geometric extremes, and shape-constrained estimation.
+</p>
+<div class="links"><a href="mailto:hlim1410@korea.ac.kr">hlim1410@korea.ac.kr</a><a href="https://github.com/HyungJun94">GitHub ↗</a><a href="CV_Hyungjun_Lim.pdf" target="_blank" rel="noopener">CV (PDF) ↗</a></div></div>
+<figure>
+  <img src="profile.webp" alt="Hyungjun Lim at his desk"
+       style="display:block;width:100%;max-width:360px;height:auto;margin:auto;border-radius:8px">
+</figure>
+</article>
+<section id="research"><h2>Research</h2><div><small>Work in progress</small>
+<h3>Shape-constrained estimation of gauge functions for multivariate geometric extremes</h3>
+<p>How often will two variables take extreme values together? I use convexity to estimate how rapidly the joint density decays in different directions, then use the fitted model to estimate probabilities beyond the observed data.</p></div></section>
+<section id="papers"><h2>Publications</h2><div>
+<div><small>Accepted for publication</small><h3>Generalized projection-based shape outlier detection in functional data</h3>
+<p>Hyungjun Lim and Arlene K. H. Kim</p>
+<div class="links"><a href="GTFS.pdf" target="_blank" rel="noopener">Manuscript (PDF) ↗</a><a href="#software">R package ↓</a></div>
+<details><summary>Summary</summary><p>Unusual shapes can be hard to see among many overlapping curves. We use extreme value theory to select functional principal component directions that reveal these differences.</p><figure><svg viewBox="0 0 440 265" role="img" aria-label="A simulated family of blue curves and one crimson curve with an unusual peak" fill="none">
+<g id="curves" stroke="#345e80" stroke-opacity=".34" stroke-width="1.2"></g>
+<script>
+const group=document.getElementById('curves');
+for(let i=0;i<=38;i++){
+ const path=document.createElementNS('http://www.w3.org/2000/svg','path');
+ let d='';
+ for(let j=0;j<=216;j++){
+ const x=j/216,t=x*6.2831853;
+ const y=138+44*Math.sin(t+1.2)+31*Math.sin(2*t-.66)+19*Math.sin(3*t+i*.31)+14*Math.cos(t+i*2.4)+i*.8-15-(i===38?103*Math.exp(-(((x-.69)/.066)**2)):0);
+ d+=(j?'L':'M')+(4+j*2)+' '+y.toFixed(2);
+ }
+ path.setAttribute('d',d);
+ if(i===38){path.setAttribute('style','stroke:#a32145;stroke-opacity:1;stroke-width:3')}
+ group.append(path)
+}
+</script></svg><figcaption>A shape outlier in simulated functional data</figcaption></figure></details></div>
+<div><small>2024</small><h3>Matching a discrete distribution by Poisson matching quantiles estimation</h3>
+<p>Hyungjun Lim and Arlene K. H. Kim<br><em>Journal of Applied Statistics</em>, 51(15), 3102–3124.</p>
+<div class="links"><a href="https://doi.org/10.1080/02664763.2024.2337082">DOI ↗</a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11536626/">Full text ↗</a></div>
+<details><summary>Summary</summary><p>We match smoothed quantiles to estimate a regression relationship when discrete responses and covariates come from separate samples.</p></details></div>
+</div></section>
+<section id="software"><h2>Software</h2><div><h3>gtfsOutliers</h3><p>An R package for detecting shape outliers in functional data. The repository includes code to reproduce the simulations and data analyses in our paper.</p><a href="https://github.com/HyungJun94/gtfs-functional-outliers">View package on GitHub ↗</a></div></section>
+<section id="teaching"><h2>Teaching</h2><div><small>Korea University</small><p>Matrix Algebra · Fall 2026<br>Introductory Statistics · 2025</p></div></section>
+<section id="cv">
+<h2>CV</h2>
+<div>
+<small>Last updated · <time datetime="2026-12-10">December 10, 2026</time></small>
+<h3>Curriculum Vitae</h3>
+<div class="links" style="margin-top:12px"><a href="CV_Hyungjun_Lim.pdf" target="_blank" rel="noopener">View PDF ↗</a>
+<a href="CV_Hyungjun_Lim.pdf" download>Download PDF ↓</a></div>
+</div>
+</section>
+</main><footer>Hyungjun Lim · Seoul, South Korea<a href="#top">Back to top ↑</a></footer>
+</body></html>
